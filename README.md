@@ -1,3 +1,4 @@
+```mermaid
 flowchart LR
 
     A["EX2A - ALL THE THINGS YOU DO<br/>Enquête réalisée auprès de 3 personnes<br/>Étude des activités quotidiennes<br/>et de l'utilisation de l'intelligence artificielle"]
@@ -70,3 +71,4 @@ flowchart LR
     class P3,P3A,P3B,P3C personne3
     class S,S1,S2,S3 synthese
     class S4 conclusion
+```
